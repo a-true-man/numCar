@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">חיפוש כלי רכב</string>
+    <string name="navigation_drawer_open">פתח תפריט ניווט</string>
+    <string name="navigation_drawer_close">סגור תפריט ניווט</string>
+    <string name="Unknown">קובץ לא ידוע</string>
+    <string name="url">https://mitmachim.top/topic/88466/%D7%A9%D7%99%D7%AA%D7%95%D7%A3-%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%94-%D7%9C%D7%96%D7%99%D7%94%D7%95%D7%99-%D7%A4%D7%99%D7%A8%D7%98%D7%99-%D7%A8%D7%9B%D7%91-%D7%A2-%D7%99-%D7%9C%D7%95%D7%97%D7%99%D7%AA-%D7%A8%D7%99%D7%A9%D7%95%D7%99-%D7%90%D7%95%D7%A4%D7%9C%D7%99%D7%99%D7%9F</string>
+    <string name="about">האפליקציה נוצרה על ידי איש אמת ושלמה רביב מאתר מתמחים טופ האתר נוצר לתת מענה לכל אלה שאין להם אינטרנט ונותן מידע ללא אינטרנט על רוב הרכבים בישראל להארות ולהערות ניתן לפנות אל שלמה רביב או איש אמת מאתר מתמחים טופ. שנת 2025</string>
+    <string name="file_not_selected">בחירת הקובץ בוטלה</string>
+    <string name="enter_car_number">אנא הכנס מספר רכב</string>
+    <string name="not_db_loded">אין מאגר, אנא טען מאגר תחילה</string>
+    <string name="not_fonde_car">לא נמצא רכב עם מספר זה, נסה עם 0 בהתחלה</string>
+    <string name="statos_db_inpot_error1">יבוא המאגר נכשל</string>
+    <string name="statos_db_not_loaded">סטטוס מאגר - לא נטען, בחר קובץ</string>
+    <string name="statos_db_not_salectd">סטטוס מאגר, לא נמצא, הכנס קובץ</string>
+    <string name="statos_db_error">סטטוס מאגר - הטעינה נכשלה</string>
+    <string name="statos_db_ok">סטטוס - נטען</string>
+    <string name="statos_db_inpot_error">סטטוס מאגר - היבוא נכשל</string>
+</resources>

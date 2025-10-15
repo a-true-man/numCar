@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home_black_24dp"
+            android:title="דף הבית" /> <!-- יצטרך אייקון בית. נשתמש ב-Android Studio כדי להוסיף אותו. -->
+        <item
+            android:id="@+id/nav_load_db"
+            android:icon="@drawable/ic_folder_open_black_24dp"
+            android:title="טען מאגר נתונים" /> <!-- יצטרך אייקון תיקייה פתוחה. -->
+    </group>
+
+    <item android:title="אפשרויות נוספות">
+        <menu>
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info_black_24dp"
+                android:title="אודות" /> <!-- יצטרך אייקון מידע. -->
+            <item
+                android:id="@+id/nav_exit"
+                android:icon="@drawable/outline_forum_24"
+                android:title="כניסה לשרשור תמיכה" /> <!-- יצטרך אייקון X או חץ שמאלה. -->
+        </menu>
+    </item>
+</menu>

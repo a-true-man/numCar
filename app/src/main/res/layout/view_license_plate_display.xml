@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="250dp"
+    android:layout_height="60dp"
+    android:background="@drawable/license_plate_background">
+    <!-- תוכן הלוחית זהה לקובץ הקודם, רק עם TextView במקום EditText -->
+    <View
+        android:id="@+id/blue_strip"
+        android:layout_width="35dp"
+        android:layout_height="0dp"
+        android:background="#0038b8"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/flag_icon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_israel_flag"
+        app:layout_constraintTop_toTopOf="@id/blue_strip"
+        app:layout_constraintStart_toStartOf="@id/blue_strip"
+        app:layout_constraintEnd_toEndOf="@id/blue_strip"
+        app:layout_constraintBottom_toTopOf="@id/il_text"
+        app:layout_constraintVertical_chainStyle="packed"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:id="@+id/il_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IL"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/flag_icon"
+        app:layout_constraintStart_toStartOf="@id/blue_strip"
+        app:layout_constraintEnd_toEndOf="@id/blue_strip"
+        app:layout_constraintBottom_toBottomOf="@id/blue_strip" />
+
+    <TextView
+        android:id="@+id/tv_license_number_display"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:textColor="@android:color/black"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/blue_strip"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="12-345-67" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ישראל • ISRAEL"
+        android:textSize="8sp"
+        android:textColor="@android:color/black"
+        app:layout_constraintTop_toBottomOf="@id/tv_license_number_display"
+        app:layout_constraintStart_toStartOf="@id/tv_license_number_display"
+        app:layout_constraintEnd_toEndOf="@id/tv_license_number_display"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:ignore="SmallSp" />
+</androidx.constraintlayout.widget.ConstraintLayout>
